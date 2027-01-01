@@ -2,6 +2,9 @@
 
 A lightweight document retrieval application built with Python, Streamlit and scikit-learn.
 
+## Demo
+![Document search demonstration](demo.png)
+
 ## Features
 - Upload PDF and TXT documents
 - Search across multiple files
