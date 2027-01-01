@@ -2,6 +2,8 @@
 
 A lightweight document retrieval application built with Python, Streamlit and scikit-learn.
 
+[🚀 Live Demo](https://ai-document-search-rdg3.onrender.com)
+
 ## Demo
 ![Document search demonstration](demo.png)
 
